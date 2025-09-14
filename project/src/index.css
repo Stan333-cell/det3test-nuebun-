@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.2;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  .backdrop-blur-xs {
+    backdrop-filter: blur(2px);
+  }
+  
+  .section-divider {
+    position: relative;
+  }
+  
+  .section-divider::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(251, 191, 36, 0.3), transparent);
+  }
+  
+  .angled-divider {
+    position: relative;
+  }
+  
+  .angled-divider::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: linear-gradient(135deg, transparent 49%, currentColor 50%);
+    z-index: 1;
+  }
+  
+  .car-texture {
+    background-image: 
+      radial-gradient(circle at 25% 25%, rgba(251, 191, 36, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 75% 75%, rgba(251, 191, 36, 0.03) 0%, transparent 50%),
+      linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0%, rgba(31, 41, 55, 0.1) 100%);
+  }
+  
+  .metallic-texture {
+    background-image: 
+      linear-gradient(45deg, rgba(156, 163, 175, 0.05) 25%, transparent 25%),
+      linear-gradient(-45deg, rgba(156, 163, 175, 0.05) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, rgba(156, 163, 175, 0.05) 75%),
+      linear-gradient(-45deg, transparent 75%, rgba(156, 163, 175, 0.05) 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+  }
+  
+  .glossy-pattern {
+    background-image: 
+      radial-gradient(ellipse at top, rgba(251, 191, 36, 0.1) 0%, transparent 70%),
+      linear-gradient(180deg, rgba(0, 0, 0, 0.8) 0%, rgba(17, 24, 39, 0.9) 100%);
+  }
+  
+  .premium-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(249, 250, 251, 0.98) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(251, 191, 36, 0.2);
+  }
+  
+  .premium-shadow {
+    box-shadow: 
+      0 4px 6px -1px rgba(0, 0, 0, 0.1),
+      0 2px 4px -1px rgba(0, 0, 0, 0.06),
+      0 0 0 1px rgba(251, 191, 36, 0.1);
+  }
+  
+  .glow-effect {
+    box-shadow: 
+      0 0 20px rgba(251, 191, 36, 0.3),
+      0 0 40px rgba(251, 191, 36, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+  
+  .section-header {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(251, 191, 36, 0.8);
+    margin-bottom: 1rem;
+  }
+  
+  .enhanced-readability {
+    line-height: 1.8;
+    font-weight: 400;
+  }
+  
+  .enhanced-readability-medium {
+    line-height: 1.7;
+    font-weight: 500;
+  }
+}
